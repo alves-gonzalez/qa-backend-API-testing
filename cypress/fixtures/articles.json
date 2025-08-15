@@ -1,0 +1,36 @@
+{"articles": [
+  {
+    "slug": "first-article",
+    "title": "First Article",
+    "description": "First article description",
+    "body": "First article body",
+    "favoritesCount": 5,
+    "favorited": false,
+    "author": {
+      "username": "user1",
+      "bio": "",
+      "image": "https://static.productionready.io/images/smiley-cyrus.jpg",
+      "following": false
+    },
+    "createdAt": "2025-08-15T12:00:00.000Z",
+    "updatedAt": "2025-08-15T12:00:00.000Z",
+    "tagList": ["Cypress"]
+  },
+  {
+    "slug": "second-article",
+    "title": "Second Article",
+    "description": "Second article description",
+    "body": "Second article body",
+    "favoritesCount": 1,
+    "favorited": false,
+    "author": {
+      "username": "user2",
+      "bio": "",
+      "image": "https://static.productionready.io/images/smiley-cyrus.jpg",
+      "following": false
+    },
+    "createdAt": "2025-08-15T12:00:00.000Z",
+    "updatedAt": "2025-08-15T12:00:00.000Z",
+    "tagList": ["Testing"]
+  }
+], "articlesCount": 2}
